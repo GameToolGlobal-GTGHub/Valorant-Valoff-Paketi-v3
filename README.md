@@ -13,10 +13,10 @@ En çok tercih edilen, tam kapsamlı bellek okuma ve optimizasyon paketi.
 * **Durum:** 🟢 UNDETECTED (Güvenli)
 * **Son Güncelleme:** Mayıs 2026
 * **Özellikler:** Gelişmiş FOV Radar, Smart Filter, Smooth Mode, AİM Bot, Trigger, ESP.
-* 📥 [**[SÜRÜM 1 - HIZLI İNDİR]**](https://ay.live/valf1)
-* 📥 [**[SÜRÜM 2 - HIZLI İNDİR]**](https://lnk.news/RsBa)
-* 📥 [**[SÜRÜM 3 - HIZLI İNDİR]**](https://ay.live/valf3)
-* 📥 [**[SÜRÜM 4 - HIZLI İNDİR]**](https://lnk.news/ep2zPe)
+* 📥 [**[SÜRÜM 1 - HIZLI İNDİR]**](https://ay.live/valfff)
+* 📥 [**[SÜRÜM 2 - HIZLI İNDİR]**](https://lnk.news/OFQq)
+* 📥 [**[SÜRÜM 3 - HIZLI İNDİR]**](https://ay.live/valgvv)
+* 📥 [**[SÜRÜM 4 - HIZLI İNDİR]**](https://lnk.news/6TFxqd)
 
 ---
 
